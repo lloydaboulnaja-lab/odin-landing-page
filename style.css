@@ -3,6 +3,7 @@ body {
     display: flex;
     flex-direction: column;
     
+    
 }
 
 header, .hero, .quote, footer {
@@ -13,9 +14,17 @@ header, .hero, footer {
     background-color: #1F2937;
 }
 
+header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
 #logo-text {
     font-size: 24px;
     color: #F9FAF8;
+    display: flex;
+    justify-self: flex-start;
 }
 
 a, footer {
@@ -59,5 +68,18 @@ button, .call-action {
 }
 
 #author {
+    font-weight: bold;
+}
+
+#call-button {
+    border: 2px solid white;
+}
+
+button {
+    border-radius: 10px;
+    border: 0px;
+    padding: 5px;
+    color: white;
+    font-size: 15px;
     font-weight: bold;
 }
