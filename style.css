@@ -1,7 +1,63 @@
-/*body {
+body {
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
     display: flex;
-    justify-content: center;
-    align-items: center;
     flex-direction: column;
     
+}
+
+header, .hero, .quote, footer {
+    min-width: 1920px;
+}
+
+header, .hero, footer {
+    background-color: #1F2937;
+}
+
+#logo-text {
+    font-size: 24px;
+    color: #F9FAF8;
+}
+
+a, footer {
+    color: #d3d3d3;
+}
+
+a {
+    text-decoration: none; 
+}
+
+#hero-main {
+    font-size: 48px;
+    color: #F9FAF8;
+    font-weight: 900;
+}
+
+#hero-sec {
+    font-size: 18px;
+    color: #E5E7EB;
+}
+
+button, .call-action {
+    background-color: #3882F6;
+}
+
+#rand-title {
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 900;
+}
+
+.quote {
+    background-color: #E5E7EB;
+}
+
+#quote-text{
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 300;
+    font-style: italic;
+}
+
+#author {
+    font-weight: bold;
 }
